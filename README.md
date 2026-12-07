@@ -73,3 +73,16 @@ Estou em constante aprendizado, buscando aprimorar as minhas habilidades e trans
 - Github: https://www.github.com/jonatasoliveiradasilva
 - Instagram: https://www.instagram.com/o_xonatas
 - LinkedIn: https://www.linkedin.com/in/jonatasoliveiradasilva
+
+## Além do Código
+
+- Música também faz parte da minha vida!
+- Gosto de explorar diferentes artistas, descobrir novos álbuns e acompanhar lançamentos, especialmente de POP e R&B.
+
+<a href="https://open.spotify.com/user/oliveirajonatas">
+  <img
+    src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=oliveirajonatas&amp;count=10&amp;width=500&amp;radius=3"
+    alt="Spotify Recently Played"
+    width="500"
+  />
+</a>
